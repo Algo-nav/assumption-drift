@@ -1,65 +1,64 @@
 {
-  "processed_through": "2026-10-28",
+  "processed_through": "2026-12-05",
   "companies": {
     "0000002488": {
-      "last_filing_date": "2026-09-28",
+      "last_filing_date": "2026-11-20",
       "accessions_on_last_date": [
-        "0000002488-26-000182"
+        "0000002488-26-000218"
       ]
     },
     "0000019617": {
-      "last_filing_date": "2026-10-20",
+      "last_filing_date": "2026-11-17",
       "accessions_on_last_date": [
-        "0001193125-26-426704"
+        "0000019617-26-000407"
       ]
     },
     "0000027419": {
-      "last_filing_date": "2026-08-28",
+      "last_filing_date": "2026-11-25",
       "accessions_on_last_date": [
-        "0000027419-26-000042"
+        "0000027419-26-000053"
       ]
     },
     "0000060667": {
-      "last_filing_date": "2026-09-02",
+      "last_filing_date": "2026-11-25",
       "accessions_on_last_date": [
-        "0000060667-26-000119"
+        "0000060667-26-000130"
       ]
     },
     "0000104169": {
-      "last_filing_date": "2026-10-23",
+      "last_filing_date": "2026-11-30",
       "accessions_on_last_date": [
-        "0001193125-26-429539"
+        "0000104169-26-000174"
       ]
     },
     "0000354950": {
-      "last_filing_date": "2026-08-25",
+      "last_filing_date": "2026-11-20",
       "accessions_on_last_date": [
-        "0001628280-26-058715"
+        "0001628280-26-075287"
       ]
     },
     "0000723125": {
-      "last_filing_date": "2026-10-09",
+      "last_filing_date": "2026-11-05",
       "accessions_on_last_date": [
-        "0000723125-26-000023"
+        "0001104659-26-123389"
       ]
     },
     "0000731766": {
-      "last_filing_date": "2026-10-13",
+      "last_filing_date": "2026-11-09",
       "accessions_on_last_date": [
-        "0000731766-26-000255"
+        "0000731766-26-000274"
       ]
     },
     "0000773840": {
-      "last_filing_date": "2026-10-22",
+      "last_filing_date": "2026-11-30",
       "accessions_on_last_date": [
-        "0000773840-26-000141",
-        "0000773840-26-000143"
+        "0000773840-26-000146"
       ]
     },
     "0000789019": {
-      "last_filing_date": "2026-09-02",
+      "last_filing_date": "2026-11-05",
       "accessions_on_last_date": [
-        "0001193125-26-380280"
+        "0001193125-26-448357"
       ]
     },
     "0000796343": {
@@ -69,33 +68,33 @@
       ]
     },
     "0000804328": {
-      "last_filing_date": "2026-09-08",
+      "last_filing_date": "2026-11-24",
       "accessions_on_last_date": [
-        "0001104659-26-105718"
+        "0000804328-26-000138"
       ]
     },
     "0001018724": {
-      "last_filing_date": "2026-09-14",
+      "last_filing_date": "2026-12-04",
       "accessions_on_last_date": [
-        "0001104659-26-107526"
+        "0001104659-26-134848"
       ]
     },
     "0001045810": {
-      "last_filing_date": "2026-09-03",
+      "last_filing_date": "2026-11-23",
       "accessions_on_last_date": [
-        "0001045810-26-000078"
+        "0001045810-26-000090"
       ]
     },
     "0001108524": {
-      "last_filing_date": "2026-10-20",
+      "last_filing_date": "2026-12-03",
       "accessions_on_last_date": [
-        "0001193125-26-425881"
+        "0001108524-26-000260"
       ]
     },
     "0001326801": {
-      "last_filing_date": "2026-10-22",
+      "last_filing_date": "2026-11-23",
       "accessions_on_last_date": [
-        "0001628280-26-066773"
+        "0001628280-26-075541"
       ]
     },
     "0001730168": {

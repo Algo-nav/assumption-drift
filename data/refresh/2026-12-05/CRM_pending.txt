@@ -1,0 +1,151 @@
+── 1/8 ── 01M0XNVN00EG3H7EVEH4DN9M65 ── CRMtax rate  Q3 FY2027  (stated 2026-08-26)
+target: 21.8 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm
+
+excerpt:
+  (1) The Company's GAAP tax provision is expected to be approximately 21.8% for the three months ended October 31, 2026 and 22.3% for the year ended January 31, 2027.
+
+outcome: none (no later 8-K release for that period found)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 23.5 on 2026-12-02
+  (3)During the three months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $0.45 and $0.21 based on a U.S. tax rate of 23.5%, and non-GAAP diluted net
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+proposed: unresolved  verify: no (The excerpt states the tax rate for 'the three months ended October 31, 2026' (Q3 FY2027) is 'approximately 21.8%', which matches the claim's metric, value, and period. However, the excerpt reports th)  conflict: false
+approved: true  hand_verified: false  note: false alarm: Oct 31 2026 quarter is Q3 FY2027; 21.8 is the quarter figure; proposed change applied [d9431907f4]: invalidation_condition
+
+── 2/8 ── 01F6NHXT00RGN105HFWJZD803J ── CRMtax rate  FY2022  (stated 2021-05-27)
+target: 44.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852421000027/crm-q1fy22xexhibit991.htm
+
+excerpt:
+  (1)The Company's GAAP tax provision is expected to be approximately 132% for the three months ended July 31, 2021, and approximately 44% for the year ended January 31, 2022.
+
+outcome: none (the model found no line reporting that metric for that period)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 21.5 on 2022-03-01
+  GAAP tax rate of 22.0% and 21.5%, respectively.
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852422000010/crm-q4fy22xexhibit991.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: proposed change rejected [580227705f]: outcome wrong: "X and Y, respectively" sentence, second figure is the prior year; item 10; proposed change rejected [6c675390c6]: outcome wrong: in the 'X and Y, respectively' sentence the second figure is the prior year (item 10); rejected before, rejected again
+
+── 3/8 ── 01FDX9PG00FPQ2ZEW2R03XRKK7 ── CRMtax rate  FY2022  (stated 2021-08-25)
+target: 23.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852421000044/crm-q2fy22xexhibit991.htm
+
+excerpt:
+  (1)The Company's GAAP tax provision is expected to be approximately 67% for the three months ended October 31, 2021, and approximately 23% for the year ended January 31, 2022.
+
+outcome: none (the model found no line reporting that metric for that period)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 21.5 on 2022-03-01
+  GAAP tax rate of 22.0% and 21.5%, respectively.
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852422000010/crm-q4fy22xexhibit991.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: proposed change rejected [9337279809]: outcome wrong: "X and Y, respectively" sentence, second figure is the prior year; item 10; proposed change rejected [66169a6a65]: outcome wrong: in the 'X and Y, respectively' sentence the second figure is the prior year (item 10); rejected before, rejected again
+
+── 4/8 ── 01FNQ28700VACRWXAQ5QQ1XAQT ── CRMtax rate  FY2022  (stated 2021-11-30)
+target: 11.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852421000051/crm-q3fy22xexhibit991.htm
+
+excerpt:
+  (1)The Company's GAAP tax provision is expected to be approximately 34% for the three months ended January 31, 2022, and approximately 11% for the year ended January 31, 2022.
+
+outcome: none (the model found no line reporting that metric for that period)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 21.5 on 2022-03-01
+  GAAP tax rate of 22.0% and 21.5%, respectively.
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852422000010/crm-q4fy22xexhibit991.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: proposed change rejected [285c833982]: outcome wrong: "X and Y, respectively" sentence, second figure is the prior year; item 10; proposed change rejected [233b2c974c]: outcome wrong: in the 'X and Y, respectively' sentence the second figure is the prior year (item 10); rejected before, rejected again
+
+── 5/8 ── 01H91VTS007H1F875HE8HDPB0K ── CRMtax rate  FY2024  (stated 2023-08-30)
+target: 25.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852423000037/crm-q2fy24xexhibit991.htm
+
+excerpt:
+  (1) The Company's GAAP tax provision is expected to be approximately 27% for the three months ended October 31, 2023, and approximately 25% for the year ended January 31, 2024.
+
+outcome: none (the model found no line reporting that metric for that period)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 23.5 on 2024-02-28
+  For fiscal 2024 and 2023, the Company used a projected non-GAAP tax rate of 23.5% and 22.0%, respectively.
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852424000002/crm-q4fy24xexhibit991.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: proposed change rejected [35f9a426b2]: outcome wrong: "projected non-GAAP tax rate" is the fixed-rate convention and forward-looking; GAAP provision row; proposed change rejected [20481cb190]: outcome wrong: the projected non-GAAP tax rate is the fixed-rate convention and forward-looking, not the reported GAAP provision; rejected before, rejected again
+
+── 6/8 ── 01HGC606007Y0DMW12V0A1QV99 ── CRMtax rate  FY2024  (stated 2023-11-29)
+target: 21.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852423000046/crm-q3fy24xexhibit991.htm
+
+excerpt:
+  (1) The Company's GAAP tax provision is expected to be approximately 26% for the three months ended January 31, 2024, and approximately 21% for the year ended January 31, 2024.
+
+outcome: none (the model found no line reporting that metric for that period)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 23.5 on 2024-02-28
+  For fiscal 2024 and 2023, the Company used a projected non-GAAP tax rate of 23.5% and 22.0%, respectively.
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852424000002/crm-q4fy24xexhibit991.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: proposed change rejected [cb2619f3c0]: outcome wrong: "projected non-GAAP tax rate" is the fixed-rate convention and forward-looking; GAAP provision row; proposed change rejected [12e2409e75]: outcome wrong: the projected non-GAAP tax rate is the fixed-rate convention and forward-looking, not the reported GAAP provision; rejected before, rejected again
+
+── 7/8 ── 01HQPG5K00V2WC7QY35N582CFG ── CRMtax rate  FY2025  (stated 2024-02-28)
+target: 22.5 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852424000002/crm-q4fy24xexhibit991.htm
+
+excerpt:
+  (1) The Company's GAAP tax provision is expected to be approximately 22.5% for the three months ended April 30, 2024, and approximately 22.5% for the year ended January 31, 2025.
+
+outcome: none (the model found no line reporting that metric for that period)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 22.0 on 2025-02-26
+  For fiscal 2025 and 2024, the Company used a projected non-GAAP tax rate of 22.0% and 23.5%, respectively.
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852425000002/crm-q4fy25xexhibit991.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: proposed change rejected [056c23450e]: outcome wrong: "projected non-GAAP tax rate" is the fixed-rate convention and forward-looking; GAAP provision row; proposed change rejected [9baac58c2f]: outcome wrong: the projected non-GAAP tax rate is the fixed-rate convention and forward-looking, not the reported GAAP provision; rejected before, rejected again
+
+── 8/8 ── 01M0XNVN00QH19N2D4ZKGB5TT9 ── CRMrevenue  Q3 FY2027  (stated 2026-08-26)
+target: 11.42 to 11.5 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm
+
+excerpt:
+  Initiates third quarter FY27 revenue guidance of $11.42 billion to $11.5 billion, up 11% - 12% Y/Y and in CC, including slightly above 4pts Informatica contribution
+
+outcome: none (no later 8-K release for that period found)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 11.6 on 2026-12-02
+  Revenue of $11.6 billion, up 13% Y/Y and in CC, including $470 million Informatica contribution
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: (none)

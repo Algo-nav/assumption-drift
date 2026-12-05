@@ -12,3 +12,6 @@
 {"date": "2026-10-28", "stage": "03_structure", "requests": 23, "usd": 0.083896}
 {"date": "2026-10-28", "stage": "03b_verify", "requests": 11, "usd": 0.020732}
 {"date": "2026-10-28", "stage": "04_outcomes", "requests": 1, "usd": 0.001818}
+{"date": "2026-12-05", "stage": "03_structure", "requests": 77, "usd": 0.281715}
+{"date": "2026-12-05", "stage": "03b_verify", "requests": 45, "usd": 0.085415}
+{"date": "2026-12-05", "stage": "04_outcomes", "requests": 18, "usd": 0.03216}

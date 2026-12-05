@@ -292,14 +292,14 @@
 {"draft_id": "01K46DZ200HVJKCF5SSR6EKHWJ", "outcome": null, "outcome_reason": "multi-column, unconfirmed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01KBGR4F008ZDJ2RWC2CV0B0S1", "outcome": null, "outcome_reason": "multi-column, unconfirmed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01H1QHNC00YB414G098DZ4B5SG", "outcome": null, "outcome_reason": "no later 8-K release for that period found", "acknowledgement": null, "withdrawal": null}
-{"draft_id": "01M0XNVN00EG3H7EVEH4DN9M65", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M0XNVN00EG3H7EVEH4DN9M65", "outcome": {"reported_value": 23.5, "reported_at": "2026-12-02", "evidence": {"source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm", "accession_number": "0001108524-26-000258", "filing_type": "8-K", "filed_at": "2026-12-02", "fetched_at": "2026-12-05T15:25:45Z", "content_sha256": "6b80c9e2c03bda7954510afd7fe5f17f461233b2b51850ee4b0384aedef4d1c6", "excerpt": "(3)During the three months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $0.45 and $0.21 based on a U.S. tax rate of 23.5%, and non-GAAP diluted net"}}, "outcome_reason": null, "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01M2PAKF00EM0RQHW13XKZYV41", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01KJ91GV00HQ9F5SZJGCX1RF0Z", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01KJ91GV00WF4T9P56EA6FV15E", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01KSKBP800DQXYSV5SCG85YR9V", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01KSKBP800W76F3VY9F4WCJJT8", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
-{"draft_id": "01M0XNVN00C80T5ZQMVZ2BA40Z", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
-{"draft_id": "01M0XNVN00Z28GRD9DQ8A5G073", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M0XNVN00C80T5ZQMVZ2BA40Z", "outcome": null, "outcome_reason": "the matching release has no line naming the metric with a number", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M0XNVN00Z28GRD9DQ8A5G073", "outcome": null, "outcome_reason": "the matching release has no line naming the metric with a number", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01M0XNVN0035BBSDY8B503JWFY", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01M0XNVN0039W4ZTAQE7DNSGQT", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01DT31QM00QZKV2W3JC00R25GN", "outcome": null, "outcome_reason": "no later 8-K release for that period found", "acknowledgement": null, "withdrawal": null}
@@ -325,7 +325,7 @@
 {"draft_id": "01KSKBP8007G5BXK97QCBHP1VJ", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01KSKBP80041MDJ97DK84B0DKN", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01M0XNVN00C09DRQADVC7B7ZD5", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
-{"draft_id": "01M0XNVN00QH19N2D4ZKGB5TT9", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M0XNVN00QH19N2D4ZKGB5TT9", "outcome": {"reported_value": 11.6, "reported_at": "2026-12-02", "evidence": {"source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm", "accession_number": "0001108524-26-000258", "filing_type": "8-K", "filed_at": "2026-12-02", "fetched_at": "2026-12-05T15:25:45Z", "content_sha256": "6b80c9e2c03bda7954510afd7fe5f17f461233b2b51850ee4b0384aedef4d1c6", "excerpt": "Revenue of $11.6 billion, up 13% Y/Y and in CC, including $470 million Informatica contribution"}}, "outcome_reason": null, "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01M0XNVN00YWBSQ0DY6DQAP1F3", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01M0XNVN00DBS6Z8R313H8VSVF", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01M0XNVN00YXJNVNAJSBJZVVAR", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
@@ -344,3 +344,14 @@
 {"draft_id": "01K46DZ200WH3E5RTR46EM3WRE", "outcome": {"reported_value": 41.5, "reported_at": "2026-02-25", "evidence": {"source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000056/crm-q4fy26xexhibit991.htm", "accession_number": "0001108524-26-000056", "filing_type": "8-K", "filed_at": "2026-02-25", "fetched_at": "2026-09-20T07:25:46Z", "content_sha256": "19d3b91a33700f44745b0943e84a5c9170b1df7656674fc11c6eb49c60b79d48", "excerpt": "FY26 revenue of $41.5 billion, up 10% Y/Y and 9% in CC, including $399 million Informatica contribution"}}, "outcome_reason": null, "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01K46DZ20090M6VJGRAXC02DAQ", "outcome": null, "outcome_reason": "the model found no line reporting that metric for that period", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01KBGR4F00DQKFMSJG0HM6TFFD", "outcome": null, "outcome_reason": "the model found no line reporting that metric for that period", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T300AAD3XAGVJB2A6PZB", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T3008M27HA1J16TEQP86", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T300GQNZJM8Q5BXW1ZR5", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T300QJ3MVGPB1JDMQG3J", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T3009CPQEV2FCT7R8KPW", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T3004KPDNGQB93A8ZFNT", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T300TYMZ98K08C59N78Y", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T300N89B89647GK8BQRT", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T300W2NMCS4187T5HYJ9", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T3004ATN4WG8KG8G5FPF", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M8T0T300N4HGXV2RMEWRF94G", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
