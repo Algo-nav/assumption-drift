@@ -1,0 +1,27 @@
+── 1/2 ── 01M9C1K400BKMDXRS36EYE042Z ── AVGOoperating margin non-GAAP  Q1 FY2027  (stated 2026-12-09)
+target: 66.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+
+excerpt:
+  Consolidated revenue grew 97% year-over-year to $35.4 billion, and non-GAAP EPS grew 100% year-over-year to $3.91,” said Amie Thuener, CFO of Broadcom Inc. “We expect Q1 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year, and we expect to maintain our non-GAAP operating margin at 66%.”
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 2/2 ── 01M9C1K400Z83EGEX3K8VF5FRZ ── AVGOrevenue  Q1 FY2027  (stated 2026-12-09)
+target: 38.7 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+
+excerpt:
+  First quarter revenue guidance of approximately $38.7 billion;
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)

@@ -1,0 +1,18 @@
+── 1/1 ── 01M1FPMP00B83AVE6JM9J9DG07 ── AVGOrevenue  Q4 FY2026  (stated 2026-09-02)
+target: 34.8 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm
+
+excerpt:
+  Fourth quarter revenue guidance of approximately $34.8 billion;
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 35.4 on 2026-12-09
+  Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period
+  EDGAR: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+
+proposed: unresolved  verify: yes  conflict: false
+approved: true  hand_verified: false  note: proposed change applied [3a9c98256c]: invalidation_condition

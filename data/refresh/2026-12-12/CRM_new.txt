@@ -1,0 +1,157 @@
+── 1/11 ── 01M8T0T300AAD3XAGVJB2A6PZB ── CRMrevenue  Q4 FY2027  (stated 2026-12-02)
+target: 12.14 to 12.29 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion, up 8% - 10% Y/Y and 9% - 10% in CC
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 2/11 ── 01M8T0T3008M27HA1J16TEQP86 ── CRMrevenue  FY2027  (stated 2026-12-02)
+target: 46.25 to 46.4 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Raises midpoint of full year FY27 revenue guidance by $75M, $175M in CC, now expects full year FY27 revenue of $46.25 billion to $46.40 billion, up 11% - 12% Y/Y and approximately 11% in CC, including slightly above 3 points ("pts") Informatica contribution.
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 3/11 ── 01M8T0T300GQNZJM8Q5BXW1ZR5 ── CRMoperating margin GAAP  FY2027  (stated 2026-12-02)
+target: 20.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Updates full year FY27 GAAP operating margin guidance to 20.0%, and maintains non-GAAP operating margin guidance of 34.3%
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 4/11 ── 01M8T0T300QJ3MVGPB1JDMQG3J ── CRMoperating margin non-GAAP  FY2027  (stated 2026-12-02)
+target: 34.3 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Updates full year FY27 GAAP operating margin guidance to 20.0%, and maintains non-GAAP operating margin guidance of 34.3%
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 5/11 ── 01M8T0T3009CPQEV2FCT7R8KPW ── CRMEPS GAAP  Q4 FY2027  (stated 2026-12-02)
+target: 1.42 to 1.44 USD per share
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Diluted net income per share
+$1.42 - $1.44 $3.39 - $3.41
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 6/11 ── 01M8T0T3004KPDNGQB93A8ZFNT ── CRMEPS non-GAAP  Q4 FY2027  (stated 2026-12-02)
+target: 3.39 to 3.41 USD per share
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Diluted net income per share
+$1.42 - $1.44 $3.39 - $3.41
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 7/11 ── 01M8T0T300TYMZ98K08C59N78Y ── CRMEPS GAAP  FY2027  (stated 2026-12-02)
+target: 10.63 to 10.65 USD per share
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Diluted net income per share
+$10.63 - $10.65 $17.31 - $17.33
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 8/11 ── 01M8T0T300N89B89647GK8BQRT ── CRMEPS non-GAAP  FY2027  (stated 2026-12-02)
+target: 17.31 to 17.33 USD per share
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  Diluted net income per share
+$10.63 - $10.65 $17.31 - $17.33
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 9/11 ── 01M8T0T300W2NMCS4187T5HYJ9 ── CRMtax rate  Q4 FY2027  (stated 2026-12-02)
+target: 21.3 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  (1) The Company's GAAP tax provision is expected to be approximately 21.3% for the three months ended January 31, 2027 and 23.0% for the year ended January 31, 2027.
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 10/11 ── 01M8T0T3004ATN4WG8KG8G5FPF ── CRMtax rate  FY2027  (stated 2026-12-02)
+target: 23.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  (1) The Company's GAAP tax provision is expected to be approximately 21.3% for the three months ended January 31, 2027 and 23.0% for the year ended January 31, 2027.
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: true
+approved: false  hand_verified: false  note: (none)
+
+── 11/11 ── 01M8T0T300N4HGXV2RMEWRF94G ── CRMtax rate  FY2027  (stated 2026-12-02)
+target: 20.5 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm
+
+excerpt:
+  For fiscal 2027, the Company uses a projected non-GAAP tax rate of 20.5%, which reflects currently available information, as well as other factors and assumptions.
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: true
+approved: false  hand_verified: false  note: (none)

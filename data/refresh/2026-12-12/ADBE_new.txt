@@ -1,0 +1,27 @@
+── 1/2 ── 01M9C1K400CSB0AVC7K87D028T ── ADBErevenue  Q1 FY2027  (stated 2026-12-09)
+target: 520.0 USD millions
+EDGAR: https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm
+
+excerpt:
+  We expect the additional week to contribute approximately $520 million to Q1 and full-year revenue compared to a typical 52-week fiscal year.
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 2/2 ── 01M9C1K400JHYPKDRWE6YJYE5W ── ADBErevenue  FY2027  (stated 2026-12-09)
+target: 520.0 USD millions
+EDGAR: https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm
+
+excerpt:
+  We expect the additional week to contribute approximately $520 million to Q1 and full-year revenue compared to a typical 52-week fiscal year.
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: no (The excerpt attributes the $520 million to Q1 and full-year revenue in aggregate ('contribute approximately $520 million to Q1 and full-year revenue'), not to full-year FY2027 revenue alone; it repres)  conflict: false
+approved: false  hand_verified: false  note: (none)
