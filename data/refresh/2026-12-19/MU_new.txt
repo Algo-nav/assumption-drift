@@ -1,0 +1,39 @@
+── 1/2 ── 01MA0MRW00AT3YDJHWKTMM93PM ── MU    (stated 2026-12-17)
+OUTLOOK BLOCK WITH NO DRAFT, not a record: 4 item(s) returned, all rejected: target_period 'FQ2-27' is not like FY2027 or Q3 FY2027
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Revenue
+$68.0 billion ± $1.5 billion $68.0 billion ± $1.5 billion
+Gross margin
+Approximately 87% Approximately 87%
+Operating expenses
+Approximately $2.64 billion Approximately $2.39 billion
+Diluted earnings per share
+$43.15 ± $1.00 $43.50 ± $1.00
+Further information regarding Micron’s business outlook is included in the prepared remarks and slides, which have been posted at investors.micron.com.
+2
+
+outcome: none (no reason recorded)
+
+proposed:   verify: (not checked)  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 2/2 ── 01MA0MRW00WFTATKBMD9FAJMWR ── MU    (stated 2026-12-17)
+OUTLOOK BLOCK WITH NO DRAFT, not a record: 7 item(s) returned, all rejected: target_period 'FQ2 FY2027' is not like FY2027 or Q3 FY2027
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Revenue
+$68.0 billion ± $1.5 billion — $68.0 billion ± $1.5 billion
+Gross margin
+Approximately 87% — % A Approximately 87%
+Operating expenses
+Approximately $2.64 billion $251 million B Approximately $2.39 billion
+Diluted earnings per share(1)
+$43.15 ± $1.00 $0.35 A, B, C $43.50 ± $1.00
+
+outcome: none (no reason recorded)
+
+proposed:   verify: (not checked)  conflict: false
+approved: false  hand_verified: false  note: (none)

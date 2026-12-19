@@ -1,0 +1,27 @@
+── 1/2 ── 01M9C1K400EK8M24WRT8H0J7VE ── AVGOoperating margin non-GAAP  Q1 FY2027  (stated 2026-12-09)
+target: 66.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+
+excerpt:
+  First quarter fiscal year 2027 Non-GAAP operating income guidance of approximately 66 percent of projected revenue (1)
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 2/2 ── 01M9C1K400Z83EGEX3K8VF5FRZ ── AVGOrevenue  Q1 FY2027  (stated 2026-12-09)
+target: 38.7 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+
+excerpt:
+  First quarter revenue guidance of approximately $38.7 billion;
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)

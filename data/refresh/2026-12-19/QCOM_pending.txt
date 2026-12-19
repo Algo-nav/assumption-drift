@@ -1,0 +1,18 @@
+── 1/1 ── 01KYNJQH0025JXZB0R0TBCWWB6 ── QCOMrevenue  Q4 FY2026  (stated 2026-07-29)
+target: 9.7 to 10.5 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/804328/000080432826000085/qcom062826erex991.htm
+
+excerpt:
+  Revenues $9.7B - $10.5B
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+PROPOSED OUTCOME (not yet reviewed)
+  reported 11.27 on 2026-11-04
+  Revenues $11,270 $— $— $— $11,270
+  EDGAR: https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm
+
+proposed: unresolved  verify: (not checked)  conflict: false
+approved: true  hand_verified: false  note: period not closed at fetch date
