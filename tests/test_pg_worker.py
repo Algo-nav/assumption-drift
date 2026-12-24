@@ -116,6 +116,23 @@ def test_one_address_has_one_request_in_flight_per_company_whatever_its_case(db)
     assert "(cik, status)" in indexes
 
 
+@pytest.mark.parametrize("drop, message", [
+    ("DROP TABLE company_requests", "there is no company_requests table: apply db/migrations/0002_company_requests.sql first"),
+    ("DROP VIEW release_rows", "there is no release_rows view: apply db/migrations/0003_release_view.sql first"),
+])
+def test_the_worker_refuses_to_start_without_its_table_or_its_view(db, monkeypatch, caplog, drop, message) -> None:
+    monkeypatch.setenv("DATABASE_URL", db.url)
+    monkeypatch.setenv("STORE_SCHEMA", db.schema)
+    runs = []
+    monkeypatch.setattr(worker.Worker, "run", lambda self, once=False: runs.append(once) or 0)
+    assert worker.main(["--once"]) == 0 and runs == [True]  # with both in place it starts
+    db.conn.execute(drop)
+    with caplog.at_level(logging.ERROR, logger="pipeline.worker"):
+        assert worker.main(["--once"]) == 2
+    assert runs == [True]  # it never got as far as the queue
+    assert [r.getMessage() for r in caplog.records if r.levelno == logging.ERROR] == [message]
+
+
 # --- the queue ----------------------------------------------------------------------------------------------------------
 
 

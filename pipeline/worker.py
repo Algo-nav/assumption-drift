@@ -695,6 +695,8 @@ def main(argv: list[str] | None = None) -> int:
         db = store.PostgresBackend()
         if not db._one("SELECT to_regclass('company_requests') IS NOT NULL"):
             raise store.StoreError("there is no company_requests table: apply db/migrations/0002_company_requests.sql first")
+        if not db._one("SELECT to_regclass('release_rows') IS NOT NULL"):
+            raise store.StoreError("there is no release_rows view: apply db/migrations/0003_release_view.sql first")
         worker = Worker(db, poll_seconds=_number("POLL_SECONDS", DEFAULT_POLL_SECONDS),
                         wait_minutes=_number("WORKER_WAIT_MINUTES", DEFAULT_WAIT_MINUTES))
     except (job.JobError, store.StoreError, ValueError) as exc:

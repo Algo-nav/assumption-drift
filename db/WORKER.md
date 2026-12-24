@@ -10,8 +10,9 @@ port and has no health endpoint.
 
     railway up --service worker
 
-Before the first deploy, apply `db/migrations/0002_company_requests.sql` to the database (see below). The worker
-refuses to start without the table and says so.
+Before the first deploy, apply `db/migrations/0002_company_requests.sql` and then `db/migrations/0003_release_view.sql`
+to the database. The worker refuses to start without the table or the view (the email's counts are read from it), and
+says which migration is missing.
 
 ## Environment
 

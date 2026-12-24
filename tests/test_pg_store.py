@@ -74,7 +74,8 @@ def test_the_schema_applies_clean_and_a_second_time_changes_nothing(pg) -> None:
     pg.apply_schema()
     assert shape() == first
     tables = {t for t, _, _ in first}
-    assert tables == {"companies", "filings", "candidates", "statements", "llm_calls", "jobs", "flags", "stage_diagnostics", "company_requests"}
+    assert tables == {"companies", "filings", "candidates", "statements", "llm_calls", "jobs", "flags", "stage_diagnostics", "company_requests",
+                      "release_rows"}  # the last one is a view: what the web app reads
 
 
 def test_the_indexes_asked_for_are_there(pg) -> None:

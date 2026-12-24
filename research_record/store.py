@@ -937,19 +937,15 @@ class PostgresBackend:
             "AND NOT COALESCE(empty_block, false)", (cik,)).rowcount
 
     def email_counts(self, cik: str) -> dict[str, Any]:
-        """The numbers the "it is live" email states, from statements and filings. A statement is counted when it is in
-        the review queue, is not an outlook-block flag, and is either machine tier or approved by a person: the rows a
-        reader is shown. It has a resolution when its status (the published one, or for a machine row the rubric's
-        proposed one) is met, missed or withdrawn. The filings are the ones those statements quote, dated by the
-        filings table."""
+        """The numbers the "it is live" email states, from release_rows, the view the company page is read from: so the
+        email counts exactly the rows the page shows. A statement has a resolution when its status there is met, missed
+        or withdrawn. The filings are the ones those statements quote, and the dates are those filings' own."""
         row = self.conn.execute(
-            "SELECT count(*), count(DISTINCT s.assumption_accession), min(COALESCE(f.filed_at, s.assumption_filed_at)), "
-            "max(COALESCE(f.filed_at, s.assumption_filed_at)), "
-            "count(*) FILTER (WHERE COALESCE(s.published_status, s.aid_proposed_status) IN ('met', 'missed', 'withdrawn')), "
-            "count(*) FILTER (WHERE s.review_tier = 'machine') "
-            "FROM statements s LEFT JOIN filings f ON f.accession = s.assumption_accession "
-            "WHERE s.cik = %s AND s.queue_seq IS NOT NULL AND NOT COALESCE(s.empty_block, false) "
-            "AND (s.review_tier = 'machine' OR s.approved)", (cik,)).fetchone()
+            "SELECT count(*), count(DISTINCT assumption->'evidence'->>'accession_number'), "
+            "min((assumption->'evidence'->>'filed_at')::date), max((assumption->'evidence'->>'filed_at')::date), "
+            "count(*) FILTER (WHERE status IN ('met', 'missed', 'withdrawn')), "
+            "count(*) FILTER (WHERE review_tier = 'machine') "
+            "FROM release_rows WHERE cik = %s", (cik,)).fetchone()
         n, n_filings, first, last, resolved, machine = row
         return {"n_statements": n, "n_filings": n_filings, "first_filing_date": first, "last_filing_date": last,
                 "n_resolved": resolved, "n_open": n - resolved, "n_machine": machine}

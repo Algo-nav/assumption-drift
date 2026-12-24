@@ -36,10 +36,25 @@ Rules the store keeps:
 
 `company_requests` has no file behind it: the site inserts the rows, `pipeline/worker.py` builds the companies and
 `pipeline/notify.py` sends the email. `db/WORKER.md` describes the worker. A database made before the table existed is
-brought up to date with `db/migrations/0002_company_requests.sql`.
+brought up to date with `db/migrations/0002_company_requests.sql`, then `db/migrations/0003_release_view.sql`.
 
 `stage_diagnostics` is not one of the seven objects the schema was asked for. It is there because four by-product files
 have no place in the seven and stage 05 reads one of them back.
+
+## What the web app reads
+
+- `release_rows`, a view, for the record. One row per statement the site shows: the fields of a release row, with the
+  same names and values, plus `review_tier`. `assumption`, `outcome` and `acknowledgement_evidence` are json objects,
+  nested as in the release. Every date is text, as the release writes it. It holds the rows `export_release.py` writes,
+  and the machine-tier rows no person has decided, whose `status` is the rubric's proposed one.
+- `company_requests` for requests. The site inserts the row, with `ip_hash` (a salted hash the worker never reads), and
+  finds it again by `token`, never by `id`.
+
+The site reads nothing else in the schema. The view runs with the rights of the role that queries it
+(`security_invoker`), so row level security applies to the site as it does on the tables.
+
+The view has no order of its own. The release's order is
+`ORDER BY company COLLATE "C", assumption->>'stated_at', record_id COLLATE "C"`.
 
 ## Column map
 
@@ -126,7 +141,7 @@ Four `statements` columns have no CSV column. They are worked out, and this is h
 | Column | Where it comes from |
 |---|---|
 | `review_decision` | From the row: `v` approved and hand-verified, `y` approved, `n` not approved with a reviewer note. `s` (held) leaves no mark in the CSV: the loader sets it on a row that is in a published company's queue, is not an outlook-block flag, is not approved and has no note; a later write keeps it while the row stays undecided. An outlook-block flag has no decision. |
-| `review_tier` | `hand` on every row with a decision. Nothing in the files records a machine-tier decision. `machine` is set by the worker, on the queued rows of a company it built that no person has decided (`store.mark_machine_tier`); a later write of the queue keeps it. This is the only record of a company's tier: `companies` has no tier column. |
+| `review_tier` | Where the row came from, not whether a person has reviewed it: `review_decision` says that. `machine` is set by the worker, on the queued rows of a company it built that no person had decided (`store.mark_machine_tier`), and does not change when a person later approves or rejects the row. `hand` is a row with a decision that was never machine tier. `NULL` is an undecided row the worker has not marked. This is the only record of a company's tier: `companies` has no tier column. |
 | `published_status` | For an approved row, `rubric.resolve_record` with `reviewed=True`: the status the release carries. The same call `06_publish` makes; `export_release.py` fails if the two disagree. |
 | `change_direction` | **No source.** Nothing in any file says whether a statement initiated, raised, lowered, maintained or withdrew guidance. `NULL` on every row. |
 

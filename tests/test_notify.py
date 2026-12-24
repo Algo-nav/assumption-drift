@@ -107,9 +107,12 @@ def test_the_log_shows_an_address_masked() -> None:
 
 
 @pytest.mark.postgres
-def test_the_counts_come_from_statements_and_filings(pg) -> None:
+def test_the_counts_are_those_of_the_rows_the_page_shows(pg) -> None:
     pilot_rows.built_company(pg, CIK, "EXMP", "Example Corporation")
-    assert pg.email_counts(CIK) == COUNTS  # four statements; the flag row and the unqueued draft are not counted
+    assert pg.email_counts(CIK) == COUNTS  # four statements; the flag row, the unqueued draft and the rejected row are not counted
+    assert pg._all("SELECT review_tier, aid_proposed_status, assumption_filed_at FROM statements WHERE cik = %s AND review_decision = 'n'",
+                   (CIK,)) == [("machine", "met", date(2025, 11, 4))]  # it is there, and would have changed every count but the open one
+    assert pg._one("SELECT count(*) FROM release_rows WHERE cik = %s", (CIK,)) == COUNTS["n_statements"]
     # a company reviewed by hand: only the rows a person approved are counted, and none is machine tier
     other = "0000000456"
     pilot_rows.built_company(pg, other, "OTHR", "Other Corp", tier="hand")

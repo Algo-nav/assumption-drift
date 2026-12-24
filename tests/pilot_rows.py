@@ -18,13 +18,16 @@ def filing(db, cik: str, accession: str, filed: str) -> None:
 
 
 def statement(db, cik: str, n: int, accession: str, *, proposed: str = "unresolved", tier: str | None = None,
-              approved: bool | None = None, published: str | None = None, empty_block: bool | None = None, queued: bool = True) -> str:
+              approved: bool | None = None, published: str | None = None, empty_block: bool | None = None, queued: bool = True,
+              rejected: bool = False) -> str:
     """One statements row in the company's review queue (or, with queued=False, a draft 05 has not queued)."""
     record_id = common.stable_ulid(f"{cik}-{n}", date(2026, 11, 1))
     db.conn.execute(
-        "INSERT INTO statements (record_id, cik, assumption_accession, aid_proposed_status, review_tier, approved, published_status, "
-        "empty_block, queue_seq, status) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, 'open')",
-        (record_id, cik, accession, proposed, tier, approved, published, empty_block, n if queued else None))
+        "INSERT INTO statements (record_id, cik, assumption_accession, assumption_filed_at, aid_proposed_status, review_tier, approved, "
+        "review_decision, published_status, empty_block, queue_seq, status) "
+        "VALUES (%s, %s, %s, (SELECT filed_at FROM filings WHERE accession = %s), %s, %s, %s, %s, %s, %s, %s, 'open')",
+        (record_id, cik, accession, accession, proposed, tier, approved, "n" if rejected else "y" if approved else None, published,
+         empty_block, n if queued else None))
     return record_id
 
 
@@ -44,6 +47,10 @@ def four_statements(db, cik: str, *, tier: str | None = "machine") -> None:
                   published=status if hand else None)
     statement(db, cik, 4, second, empty_block=True)          # an outlook-block flag: not a statement, never counted
     statement(db, cik, 5, second, queued=False)              # a draft that is not in the queue: not counted
+    if tier == "machine":                                    # a machine row a person rejected: it, its filing and its date are not counted
+        third = f"{cik}-25-000011"
+        filing(db, cik, third, "2025-11-04")
+        statement(db, cik, 6, third, proposed="met", tier=tier, approved=False, rejected=True)
 
 
 class FakePost:

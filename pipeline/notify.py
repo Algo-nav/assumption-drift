@@ -7,7 +7,7 @@
     NOTIFY_MAX_PER_ADDRESS_PER_DAY   how many emails one address may get in a UTC day (default 5)
 
 The body is plain text and has one shape. Every value in it is read from a database row: the company's name and ticker
-from `companies`, the counts and filing dates from `statements` and `filings` (research_record.store.email_counts), the
+from `companies`, the counts and filing dates from `release_rows`, what the page shows (research_record.store.email_counts), the
 day of the request from `company_requests.created_at`. Nothing a visitor typed is put in an email, because the address
 on a request is not verified: whoever receives it may not be the person who asked.
 
