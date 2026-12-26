@@ -27,7 +27,7 @@ def uid(n: int) -> str:
 
 
 D1, D2, D3, D9, NEW = uid(1), uid(2), uid(3), uid(9), uid(4)
-OPEN, NOREL, NOTRUN, DEAD, MISS, HIT, OLDMISS, ACKED, FLAG, WDRN = (uid(i) for i in range(11, 21))
+OPEN, NOREL, NOTRUN, DEAD, MISS, HIT, OLDMISS, ACKED, FLAG, WDRN, NOLINE = (uid(i) for i in range(11, 22))
 
 
 def outcomes_file(world):
@@ -128,7 +128,8 @@ def test_from_review_picks_the_unresolved_rows_the_open_ack_windows_and_the_open
         review_row(record_data, OPEN, reason="period not closed"),
         review_row(record_data, NOREL, reason="no later 8-K release for that period found"),
         review_row(record_data, NOTRUN, reason="outcome search not run"),
-        review_row(record_data, DEAD, reason="the matching release has no line naming the metric with a number"),
+        review_row(record_data, NOLINE, reason="the matching release has no line naming the metric with a number"),
+        review_row(record_data, DEAD, reason="the model found no line reporting that metric for that period"),
         review_row(record_data, MISS, outcome=missed),
         review_row(record_data, HIT, outcome=hit),
         review_row(record_data, OLDMISS, outcome=outcome_of(record_data, 4.8, "2023-01-02")),  # 400 days from it ended long before as_of
@@ -137,8 +138,8 @@ def test_from_review_picks_the_unresolved_rows_the_open_ack_windows_and_the_open
     ]
     fiscal = dataclasses.replace(COMPANY, fiscal_year_end_month=4)  # a fiscal calendar, to date the periods
     picks, known = outcomes.select_from_review(fiscal, rows, as_of=date(2024, 9, 1), ack_days=400)
-    assert [s["draft_id"] for s in picks["outcome"]] == [OPEN, NOREL, NOTRUN]
-    assert [s["draft_id"] for s in picks["ack"]] == [OPEN, NOREL, NOTRUN, MISS]
+    assert [s["draft_id"] for s in picks["outcome"]] == [OPEN, NOREL, NOTRUN, NOLINE]
+    assert [s["draft_id"] for s in picks["ack"]] == [OPEN, NOREL, NOTRUN, NOLINE, MISS]
     assert known == {MISS: {"reported_value": 4.8, "reported_at": "2024-05-01"}}
     # Q4 FY2024 of a fiscal year ending in April closes 2024-04-30: no row has an open period on 2024-09-01, and all do on 2024-04-01
     assert picks["withdrawal"] == []

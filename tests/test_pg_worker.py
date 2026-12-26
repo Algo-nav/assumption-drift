@@ -164,7 +164,7 @@ def test_a_company_that_is_already_built_goes_live_at_once_and_is_emailed(db, tm
     (call,) = post.calls
     assert call["json"]["to"] == ["reader@example.com"] and call["json"]["subject"] == "EXMP is live on assumption-drift"
     assert call["json"]["text"].startswith("Example Corporation (EXMP) is built.\n\n4 forward-looking statements from 2 filings, 2024-02-01 to 2025-08-05.\n"
-                                           "2 have a resolution; 2 are still open.\n\nhttps://pilot.scndorder.com/company/exmp\n")
+                                           "2 resolved, 1 withdrawn, 1 still open.\n\nhttps://pilot.scndorder.com/company/exmp\n")
     assert "You asked for this company on 2026-11-20." in call["json"]["text"] and "Typed" not in call["json"]["text"]
     w.tick()
     assert len(post.calls) == 1  # once

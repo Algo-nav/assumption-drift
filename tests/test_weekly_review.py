@@ -151,6 +151,21 @@ def test_a_touched_row_is_not_filled_it_gets_a_proposal_and_nothing_else_moves(q
     assert after["aid_derived_snapshot"] == before["aid_derived_snapshot"]  # propose_change would have rebuilt it from the row itself
 
 
+def test_a_note_on_an_undecided_row_goes_through_the_csv_as_written(queue, parts) -> None:
+    """Files mode has no column for a held row: what must survive a rewrite is the note, on a row that is still not approved
+    and has no outcome of its own. A row with a note is never filled, only proposed to."""
+    draft, outcome, _ = parts
+    note = "Held: outlook basis excluded the year-end charge, \"about $0.64\".\nDecide the basis before publishing."
+    before = review.build_row(draft, None, TODAY)
+    before["reviewer_note"] = note
+    put_rows(queue, before)
+    put_outcomes(queue, outcome)
+    review.attach_outcomes(COMPANY, TODAY)
+    (after,) = read_rows(queue)
+    assert after["reviewer_note"] == note and after["approved"] == "false" and after["hand_verified"] == "false"
+    assert after["outcome.reported_value"] == "" and after["change_pending_review"] == "true"
+
+
 def test_an_earlier_pending_proposal_is_kept_and_added_to(queue, parts) -> None:
     draft, outcome_row, _ = parts
     earlier = {"claim": "a re-derived claim"}

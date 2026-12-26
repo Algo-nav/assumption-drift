@@ -38,7 +38,8 @@ The weekly refresh (a runner has no data/drafts/ and only the new filings in dat
                      every search is a search of the NEW filings.
   --from-review      the drafts are rebuilt from the review CSVs (05_review.draft_stub, so a number a reviewer corrected is
                      the number searched for): for the outcome stage, rows with no outcome whose reason is "period not
-                     closed", "no later 8-K release for that period found" or "outcome search not run"; for the
+                     closed", "no later 8-K release for that period found", "the matching release has no line naming the
+                     metric with a number" or "outcome search not run"; for the
                      acknowledgement stage those rows plus missed rows with no acknowledgement whose `ack_days` window is
                      still open; for the withdrawal stage rows whose period has not closed. The drafts in data/drafts/ that
                      belong to the listed filings are added. Rows are merged into data/outcomes/ and a row keeps what it had
@@ -1171,7 +1172,10 @@ def _stage(client, cfg, ledger, step, requests, *, submit: bool, wait_minutes: f
 
 #: The reasons a row has no outcome that a later filing can change. "period not closed": the results are not out yet. "no
 #: later 8-K release...": none had been fetched when it was last looked at. "outcome search not run": 04 has not seen the row.
-UNRESOLVED_REASONS = ("period not closed", "no later 8-K release", "outcome search not run")
+#: "the matching release has no line...": the search terms did not match its wording; another release for the period, or wider
+#: terms, can. With --accessions only the listed filings are searched, so the release that was read before is not read again.
+UNRESOLVED_REASONS = ("period not closed", "no later 8-K release", "outcome search not run",
+                      "the matching release has no line naming the metric with a number")
 
 
 def select_from_review(

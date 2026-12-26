@@ -96,7 +96,7 @@ def build_email(company: dict[str, Any], counts: dict[str, Any], request: dict[s
         f"{name} ({ticker}) is built.",
         f"{counts['n_statements']} forward-looking statements from {counts['n_filings']} filings, "
         f"{counts['first_filing_date'].isoformat()} to {counts['last_filing_date'].isoformat()}.\n"
-        f"{counts['n_resolved']} have a resolution; {counts['n_open']} are still open.",
+        f"{counts['n_resolved']} resolved, {counts['n_withdrawn']} withdrawn, {counts['n_open']} still open.",
         f"{base_url.rstrip('/')}/company/{ticker.lower()}",
     ]
     if counts["n_machine"]:

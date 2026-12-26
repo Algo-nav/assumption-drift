@@ -230,7 +230,8 @@ outcomes:
     - {when: 'operating income', match: 'operating income|income from operations|operating profit'}
     - {when: 'total expenses', match: 'total (?:costs and )?expenses'}
     - {when: 'operating expense|opex', match: 'operating expenses'}
-    - {when: 'eps|earnings per share|per share', match: 'earnings per share|eps|per diluted share|diluted earnings'}
+    # Caterpillar says profit, not earnings, and splits the words: "Full-year profit was $10.74 per share in 2019".
+    - {when: 'eps|earnings per share|per share', match: 'earnings per share|eps|per diluted share|diluted earnings|profit per share|profit (?:was|of) \$\s?[\d.,]+ per share'}
     - {when: 'tax rate', match: 'tax rate'}
     - {when: 'operating cash flow', match: 'operating cash flow|cash flow from operations|cash provided by operat'}
     - {when: 'free cash flow', match: 'free cash flow'}

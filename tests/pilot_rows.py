@@ -19,20 +19,20 @@ def filing(db, cik: str, accession: str, filed: str) -> None:
 
 def statement(db, cik: str, n: int, accession: str, *, proposed: str = "unresolved", tier: str | None = None,
               approved: bool | None = None, published: str | None = None, empty_block: bool | None = None, queued: bool = True,
-              rejected: bool = False) -> str:
+              rejected: bool = False, verify: str | None = None) -> str:
     """One statements row in the company's review queue (or, with queued=False, a draft 05 has not queued)."""
     record_id = common.stable_ulid(f"{cik}-{n}", date(2026, 11, 1))
     db.conn.execute(
         "INSERT INTO statements (record_id, cik, assumption_accession, assumption_filed_at, aid_proposed_status, review_tier, approved, "
-        "review_decision, published_status, empty_block, queue_seq, status) "
-        "VALUES (%s, %s, %s, (SELECT filed_at FROM filings WHERE accession = %s), %s, %s, %s, %s, %s, %s, %s, 'open')",
+        "review_decision, published_status, empty_block, queue_seq, aid_verify, status) "
+        "VALUES (%s, %s, %s, (SELECT filed_at FROM filings WHERE accession = %s), %s, %s, %s, %s, %s, %s, %s, %s, 'open')",
         (record_id, cik, accession, accession, proposed, tier, approved, "n" if rejected else "y" if approved else None, published,
-         empty_block, n if queued else None))
+         empty_block, n if queued else None, verify))
     return record_id
 
 
 def built_company(db, cik: str, ticker: str, name: str, *, tier: str | None = "machine") -> None:
-    """A built company with four statements from two filings: two resolved (met, missed), two not."""
+    """A built company with four statements from two filings: two resolved (met, missed), one withdrawn, one open."""
     db.upsert_company(cik, ticker=ticker, name=name, status="built", fiscal_year_end_month=12)
     four_statements(db, cik, tier=tier)
 
@@ -42,7 +42,7 @@ def four_statements(db, cik: str, *, tier: str | None = "machine") -> None:
     filing(db, cik, first, "2024-02-01")
     filing(db, cik, second, "2025-08-05")
     hand = tier == "hand"
-    for n, (accession, status) in enumerate([(first, "met"), (first, "missed"), (second, "unresolved"), (second, "unresolved")]):
+    for n, (accession, status) in enumerate([(first, "met"), (first, "missed"), (second, "withdrawn"), (second, "unresolved")]):
         statement(db, cik, n, accession, proposed=status, tier=tier, approved=True if hand else None,
                   published=status if hand else None)
     statement(db, cik, 4, second, empty_block=True)          # an outlook-block flag: not a statement, never counted

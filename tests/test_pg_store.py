@@ -214,6 +214,29 @@ def test_a_held_row_stays_held_until_it_is_decided(db, parts) -> None:
     assert db._all("SELECT review_decision, review_tier FROM statements") == [("y", "hand")]
 
 
+def test_a_held_row_with_a_note_survives_a_queue_rewrite_and_a_note_alone_still_rejects_any_other_row(db, parts) -> None:
+    draft, outcome = parts
+    note = "Held: decide the basis before publishing."
+    held, bare, rejected = queue_row(draft, reviewer_note=note), queue_row(another(draft, "A")), queue_row(another(draft, "B"), reviewer_note="not guidance")
+    store.write_csv(REVIEW, [held, bare, rejected], review.COLUMNS)
+    db.conn.execute("UPDATE statements SET review_decision = 's', review_tier = 'machine' WHERE record_id = ANY(%s)", ([held["record_id"], bare["record_id"]],))
+    want = {held["record_id"]: ("s", "machine", note), bare["record_id"]: ("s", "machine", None), rejected["record_id"]: ("n", "hand", "not guidance")}
+
+    def now():
+        return {r[0]: r[1:] for r in db._all("SELECT record_id, review_decision, review_tier, reviewer_note FROM statements")}
+
+    store.write_csv(REVIEW, store.read_csv(REVIEW), review.COLUMNS)
+    assert now() == want
+    # the build's last stage: the outcome it found is proposed on the row with a note, and the hold stands
+    found = [{**outcome, "draft_id": held["record_id"]}]
+    store.write_jsonl(path("outcomes", f"{COMPANY.cik}.jsonl"), found)
+    review.attach_outcomes(COMPANY, TODAY)
+    assert now() == want
+    assert db._all("SELECT outcome_reported_value, change_pending_review FROM statements WHERE record_id = %s", (held["record_id"],)) == [(None, True)]
+    store.write_csv(REVIEW, [{**r, "approved": "true"} if r["record_id"] == held["record_id"] else r for r in store.read_csv(REVIEW)], review.COLUMNS)
+    assert now()[held["record_id"]][0] == "y"  # approving it is a decision
+
+
 def test_a_row_that_leaves_the_queue_keeps_its_draft_and_loses_its_review_columns(db, parts) -> None:
     draft, outcome = parts
     drafts = path("drafts", f"{COMPANY.cik}.jsonl")

@@ -187,8 +187,9 @@ def review_decision(row: dict[str, str]) -> str | None:
         None  nothing decided
 
     An outlook-block flag (`empty_block=true`) is not a statement and has no decision. `s`, a row looked at and held,
-    leaves no trace in the CSV: the loader sets it (see scripts/load_published.py) and a later write keeps it for as
-    long as the row stays undecided."""
+    leaves no trace in the CSV, so this never answers it: it is set in the database (scripts/load_published.py, or by
+    hand) and write_csv keeps it on a stored row until the row is approved, whatever this says and with or without a note:
+    on a held row a note says why it is held, not that it is rejected."""
     if row.get("empty_block") == "true":
         return None
     if row.get("approved") == "true":
@@ -580,7 +581,7 @@ class PostgresBackend:
             decision = review_decision(row)
             params.append((*values, decision, _published_status(row), seq))
         assignments = ", ".join(f"{c} = EXCLUDED.{c}" for c in db_columns if c not in ("record_id", "cik"))
-        held = "(EXCLUDED.review_decision IS NULL AND statements.review_decision = 's' AND NOT COALESCE(EXCLUDED.empty_block, false))"
+        held = "(statements.review_decision = 's' AND NOT COALESCE(EXCLUDED.approved, false) AND NOT COALESCE(EXCLUDED.empty_block, false))"
         with self.conn.transaction():
             self.conn.execute("UPDATE statements SET queue_seq = NULL WHERE cik = %s AND queue_seq IS NOT NULL", (cik,))
             if params:
@@ -931,24 +932,25 @@ class PostgresBackend:
 
     def mark_machine_tier(self, cik: str) -> int:
         """review_tier = machine on the company's rows that have no tier yet: rows the pipeline produced and no person
-        has decided. A row a person decided is `hand` and stays so. How many rows it set."""
+        has decided. A row a person decided is `hand` and stays so. A row the verifier said no to (aid_verify = 'no') is
+        never tiered: it stays untiered and undecided, so no page shows it until a person decides. How many rows it set."""
         return self.conn.execute(
             "UPDATE statements SET review_tier = 'machine' WHERE cik = %s AND queue_seq IS NOT NULL AND review_tier IS NULL "
-            "AND NOT COALESCE(empty_block, false)", (cik,)).rowcount
+            "AND NOT COALESCE(empty_block, false) AND aid_verify IS DISTINCT FROM 'no'", (cik,)).rowcount
 
     def email_counts(self, cik: str) -> dict[str, Any]:
         """The numbers the "it is live" email states, from release_rows, the view the company page is read from: so the
-        email counts exactly the rows the page shows. A statement has a resolution when its status there is met, missed
-        or withdrawn. The filings are the ones those statements quote, and the dates are those filings' own."""
+        email counts exactly the rows the page shows. A statement is resolved when its status there is met or missed;
+        a withdrawn one is counted apart, and the rest are open. The filings are the ones those statements quote, and the dates are those filings' own."""
         row = self.conn.execute(
             "SELECT count(*), count(DISTINCT assumption->'evidence'->>'accession_number'), "
             "min((assumption->'evidence'->>'filed_at')::date), max((assumption->'evidence'->>'filed_at')::date), "
-            "count(*) FILTER (WHERE status IN ('met', 'missed', 'withdrawn')), "
+            "count(*) FILTER (WHERE status IN ('met', 'missed')), count(*) FILTER (WHERE status = 'withdrawn'), "
             "count(*) FILTER (WHERE review_tier = 'machine') "
             "FROM release_rows WHERE cik = %s", (cik,)).fetchone()
-        n, n_filings, first, last, resolved, machine = row
+        n, n_filings, first, last, resolved, withdrawn, machine = row
         return {"n_statements": n, "n_filings": n_filings, "first_filing_date": first, "last_filing_date": last,
-                "n_resolved": resolved, "n_open": n - resolved, "n_machine": machine}
+                "n_resolved": resolved, "n_withdrawn": withdrawn, "n_open": n - resolved - withdrawn, "n_machine": machine}
 
     def worker_lock(self) -> Any | None:
         """Try to take the worker's lock, without waiting: a connection that holds it, or None when another worker has

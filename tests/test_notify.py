@@ -15,14 +15,14 @@ CIK = "0000000123"
 
 COMPANY = {"cik": CIK, "ticker": "EXMP", "name": "Example Corporation"}
 COUNTS = {"n_statements": 4, "n_filings": 2, "first_filing_date": date(2024, 2, 1), "last_filing_date": date(2025, 8, 5),
-          "n_resolved": 2, "n_open": 2, "n_machine": 4}
+          "n_resolved": 2, "n_withdrawn": 1, "n_open": 1, "n_machine": 4}
 REQUEST = {"id": 7, "cik": CIK, "email": "reader@example.com", "created_at": datetime(2026, 11, 20, 23, 30, tzinfo=timezone.utc),
            "ticker": "typed by the visitor", "name": "typed by the visitor"}
 
 BODY = """Example Corporation (EXMP) is built.
 
 4 forward-looking statements from 2 filings, 2024-02-01 to 2025-08-05.
-2 have a resolution; 2 are still open.
+2 resolved, 1 withdrawn, 1 still open.
 
 https://pilot.scndorder.com/company/exmp
 
@@ -47,7 +47,7 @@ def test_the_no_review_sentence_is_only_there_when_rows_are_machine_tier() -> No
 
 
 def test_there_is_no_email_to_build_for_a_company_with_no_statement() -> None:
-    empty = {"n_statements": 0, "n_filings": 0, "first_filing_date": None, "last_filing_date": None, "n_resolved": 0, "n_open": 0, "n_machine": 0}
+    empty = {"n_statements": 0, "n_filings": 0, "first_filing_date": None, "last_filing_date": None, "n_resolved": 0, "n_withdrawn": 0, "n_open": 0, "n_machine": 0}
     with pytest.raises(ValueError, match="no statement"):
         notify.build_email(COMPANY, empty, REQUEST, "https://pilot.scndorder.com")
 

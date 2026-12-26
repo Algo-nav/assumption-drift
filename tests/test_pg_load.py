@@ -8,6 +8,7 @@ drafts, the cached filings and the model archive (git-ignored). The release roun
 from __future__ import annotations
 
 import hashlib
+import importlib
 import importlib.util
 import json
 import sys
@@ -17,6 +18,8 @@ import pytest
 
 from pipeline import common
 from research_record import store
+
+review = importlib.import_module("pipeline.05_review")
 
 pytestmark = pytest.mark.postgres
 
@@ -81,6 +84,14 @@ def test_the_fifteen_companies_and_every_statement_are_in(loaded) -> None:
     assert loaded._one("SELECT count(*) FROM statements WHERE review_decision = 'n'") > 200
     assert loaded._one("SELECT count(*) FROM statements WHERE review_decision = 's'") == 10
     assert loaded._one("SELECT count(*) FROM statements WHERE review_decision = 's' AND (approved OR reviewer_note IS NOT NULL)") == 0
+    # rewriting every queue that has a held row changes no row of it
+    snapshot = "SELECT row_to_json(s)::text FROM statements s WHERE cik IN (SELECT cik FROM statements WHERE review_decision = 's') ORDER BY record_id"
+    before = loaded._all(snapshot)
+    with store.use(loaded):
+        for (cik,) in loaded._all("SELECT DISTINCT cik FROM statements WHERE review_decision = 's'"):
+            queue = common.REVIEW_DIR / f"{cik}.csv"
+            store.write_csv(queue, store.read_csv(queue), review.COLUMNS)
+    assert before and loaded._all(snapshot) == before
     # every decision recorded so far was a person's; nothing says how a statement changed from the one before it
     assert loaded._one("SELECT count(*) FROM statements WHERE review_decision IS NOT NULL AND review_tier IS DISTINCT FROM 'hand'") == 0
     assert loaded._one("SELECT count(*) FROM statements WHERE change_direction IS NOT NULL") == 0
