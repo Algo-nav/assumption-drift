@@ -11,7 +11,7 @@
 {"draft_id": "01JXGPZD00A3Z7KB7QVTGWH436", "outcome": null, "outcome_reason": "the matching release has no line naming the metric with a number", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01K4V14T005SWVTYCKX70WE80X", "outcome": null, "outcome_reason": "the matching release has no line naming the metric with a number", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01K4V14T00MKNNXZ92SJRCKNBN", "outcome": null, "outcome_reason": "the matching release has no line naming the metric with a number", "acknowledgement": null, "withdrawal": null}
-{"draft_id": "01ES4Z52005V85AG2VQY63BTB9", "outcome": null, "outcome_reason": "the matching release has no line naming the metric with a number", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01ES4Z52005V85AG2VQY63BTB9", "outcome": null, "outcome_reason": "no later 8-K release for that period found", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01JESG7W00BRD2A4X7Y67Q4M1Y", "outcome": {"reported_value": 23770.0, "reported_at": "2025-12-10", "evidence": {"source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000135/adbeex991q425.htm", "accession_number": "0000796343-25-000135", "filing_type": "8-K", "filed_at": "2025-12-10", "fetched_at": "2026-10-01T13:53:50Z", "content_sha256": "2870183a441c04f2ec329eab892b6ce7e8340f2e254b916a23014f5b7eb00927", "excerpt": "Adobe achieved revenue of $23.77 billion in FY2025, which represents 11% year-over-year growth as reported and in constant currency."}}, "outcome_reason": null, "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01JESG7W00055D3C7DTHH71K59", "outcome": null, "outcome_reason": "the model found no line reporting that metric for that period", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01JP3TD9007XSHS58FKKB5AQPQ", "outcome": null, "outcome_reason": "the model found no line reporting that metric for that period", "acknowledgement": null, "withdrawal": null}
@@ -19,3 +19,5 @@
 {"draft_id": "01JXGPZD00F1V7GSTC5PJX9GA2", "outcome": null, "outcome_reason": "the model found no line reporting that metric for that period", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01K4V14T00QRJ5TWW7MG6A7BV9", "outcome": null, "outcome_reason": "the model found no line reporting that metric for that period", "acknowledgement": null, "withdrawal": null}
 {"draft_id": "01K4V14T00H5NQ1T9KTCWW7AVS", "outcome": null, "outcome_reason": "the model found no line reporting that metric for that period", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M9C1K400CSB0AVC7K87D028T", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}
+{"draft_id": "01M9C1K400JHYPKDRWE6YJYE5W", "outcome": null, "outcome_reason": "period not closed", "acknowledgement": null, "withdrawal": null}

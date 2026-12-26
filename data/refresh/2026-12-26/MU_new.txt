@@ -1,0 +1,125 @@
+── 1/8 ── 01MA0MRW00Q682MMGVXZ17PZHJ ── MUrevenue  Q2 FY2027  (stated 2026-12-17)
+target: 66.5 to 69.5 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Revenue
+$68.0 billion ± $1.5 billion — $68.0 billion ± $1.5 billion
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 2/8 ── 01MA0MRW002C3A5K01950PZ1EQ ── MUgross margin GAAP  Q2 FY2027  (stated 2026-12-17)
+target: 87.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Gross margin
+Approximately 87% — % A Approximately 87%
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 3/8 ── 01MA0MRW00D8F61CGVWBEKNWG8 ── MUgross margin non-GAAP  Q2 FY2027  (stated 2026-12-17)
+target: 87.0 percent
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Gross margin
+Approximately 87% — % A Approximately 87%
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 4/8 ── 01MA0MRW00S9457KF999F2ZCZ6 ── MUoperating expenses GAAP  Q2 FY2027  (stated 2026-12-17)
+target: 2.64 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Operating expenses
+Approximately $2.64 billion $251 million B Approximately $2.39 billion
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 5/8 ── 01MA0MRW00JMQ4HHGD0NC7KMMV ── MUoperating expenses non-GAAP  Q2 FY2027  (stated 2026-12-17)
+target: 2.39 USD billions
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Operating expenses
+Approximately $2.64 billion $251 million B Approximately $2.39 billion
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 6/8 ── 01MA0MRW0016R81TCTQ2HM6C45 ── MUEPS GAAP  Q2 FY2027  (stated 2026-12-17)
+target: 42.15 to 44.15 USD per share
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Diluted earnings per share(1)
+$43.15 ± $1.00 $0.35 A, B, C $43.50 ± $1.00
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: no (The excerpt shows GAAP diluted EPS of $43.15 ± $1.00, which translates to a range of $42.15 to $44.15, matching the claim's range exactly, but the section heading and table structure indicate this fig)  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 7/8 ── 01MA0MRW00VR8DYDHCB0X6GVRS ── MUEPS non-GAAP  Q2 FY2027  (stated 2026-12-17)
+target: 42.5 to 44.5 USD per share
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Diluted earnings per share(1)
+$43.15 ± $1.00 $0.35 A, B, C $43.50 ± $1.00
+
+outcome: none (period not closed)
+
+acknowledgement: none
+
+proposed: unresolved  verify: yes  conflict: false
+approved: false  hand_verified: false  note: (none)
+
+── 8/8 ── 01MA0MRW00AT3YDJHWKTMM93PM ── MU    (stated 2026-12-17)
+OUTLOOK BLOCK WITH NO DRAFT, not a record: 4 item(s) returned, all rejected: target_period 'FQ2-27' is not like FY2027 or Q3 FY2027
+EDGAR: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm
+
+excerpt:
+  Revenue
+$68.0 billion ± $1.5 billion $68.0 billion ± $1.5 billion
+Gross margin
+Approximately 87% Approximately 87%
+Operating expenses
+Approximately $2.64 billion Approximately $2.39 billion
+Diluted earnings per share
+$43.15 ± $1.00 $43.50 ± $1.00
+Further information regarding Micron’s business outlook is included in the prepared remarks and slides, which have been posted at investors.micron.com.
+2
+
+outcome: none (no reason recorded)
+
+proposed:   verify: (not checked)  conflict: false
+approved: false  hand_verified: false  note: (none)
